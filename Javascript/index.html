@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../Assets/css/bootstrap.min.css">
+</head>
+<body>
+    <!-- DOM -->
+    <!-- manipulasi isi elemen -->
+     <h1 id="judul1"></h1>
+     <h1 id="judul2"></h1>
+     <div id="kotak1"></div>
+     <div id="kotak2"></div>
+     <img src="../Assets/image/366639.jpg" alt="">
+    <!-- manipulasi css -->
+    <!-- event handler (function dan struktur kendali)-->
+     <button id="clickme" btn btn-primary p-2>Click me!</button>
+     <hr>
+     <input type="number" id="hasil" value="0"><button id="tambah">+</button>
+    <Script src="../Assets/js/bootstrap.bundle.min.js"></Script>
+    <script src="../Assets/js/jquery.js"></script>
+    <script>
+        // manipulasi isi elemen
+        $('#judul1').text('Hello');
+        $('#judul2').text('world');
+        $('#kotak1').text('kotak1');
+        $('#kotak2').html(`
+        <table border=1>
+            <tr>
+                <td>kotak2</td>
+            </tr>
+            </table>`);
+
+            // manipulasi css
+            $('#judul1').css(
+                {
+                    color: 'blue',
+                    'background-color': 'green'
+                }
+            );
+            // manipulasi image
+
+            // $('#clickme').click(function () {
+                
+            // })
+
+            // document.addEventListener('click', function () {
+            //     $('img').attr('src','../Assets/image/398261.jpg')
+            // });
+            
+            $
+    </script>
+</body>
+</html>

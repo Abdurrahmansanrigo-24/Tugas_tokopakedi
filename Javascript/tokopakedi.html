@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tokopakedi</title>
+    <link rel="stylesheet" href="../Assets/css/bootstrap.min.css" />
+    <style>
+      body{
+        padding-bottom: 60px;
+      }
+
+      footer{
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: green;
+        color: white;
+        padding: 10px 0;
+        overflow: hidden; /*sembunyikan teks keluar layar*/
+      }
+
+      .marque{
+        white-space: 10px 0;
+        position: relative;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid">
+          <div class="row w-100 align-items-center">
+            <div class="col-auto d-flex align-items-center">
+              <img src="../Assets/image/download.jpeg" height="24" class="ms-3" />
+              <span class="ms-2 text-success"><b>Tokopakedi</b></span>
+            </div>
+
+            <div class="col text-center">
+              <span class="fw-bold text-success">Kategori</span>
+              <input
+                type="text"
+                placeholder="Cari Di Tokopakedi"
+                class="form-control d-inline-block w-50 ms-2"
+              />
+            </div>
+
+            <div class="col-auto">
+              <form class="d-flex" role="search">
+                <button class="btn btn-outline-success me-2" type="submit">
+                  Masuk
+                </button>
+                <button class="btn btn-success" type="submit">Daftar</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <p class="small">
+      Home > Komputer & LaptopLaptop > Ultrabook
+      <span class="text-success"
+        ><b
+          ><i
+            >Asus Zenbook Pro DUO UX482 Touch i7 1165G7 14.0 FHD 8GB 512GB ssd
+            W10 - SSD 1TB, 8 gb</i
+          ></b
+        ></span
+      >
+    </p>
+    <div class="container text-center">
+      <div class="row">
+        <div class="col">
+          <div class="row align-items-center">
+            <div class="col">
+              <img
+                src="../Assets/image/blue/laptop1.jpg"
+                class="mb-2 img-fluid" id="main-img"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <img src="../Assets/image/blue/laptop1.jpg" id="thumb1" width="100" />
+              <img src="../Assets/image/blue/laptop2.jpg" id="thumb2" width="100" />
+              <img src="../Assets/image/blue/laptop3.jpg" id="thumb3" width="100" />
+            </div>
+          </div>
+        </div>
+        <div class="col text-start container-fluid">
+          <p class="text-start" style="font-weight: bold">
+            Asus Zenbook Pro DUO UX482 Touch i7 1165G7 14.0 FHD 8GB 512GB ssd
+            W10-SSD 1TB,8 GB
+          </p>
+          <p class="small text-start">Terjual 10 ⭐ 5(4 Rating)</p>
+          <h1 id="harga">Rp 19.000.000</h1>
+          <hr />
+            <span><b>Pilih Ukuran:</b></span>
+            <div class="row mt-2">
+              <div class="col">
+                <button class="btn btn-outline-success" id="TB">
+                  SSD 1 TB
+                </button>
+                <button class="btn btn-outline-success" id="GB">
+                  SSD 512 GB
+                </button>
+              </div>
+            </div>
+          <hr />
+          <div class="text-start">
+            <p class="small">
+              <span>Etalase:Asus NB SLIM / SEMI SLIM Laptop</span><br />
+              <span><b>ASUS ZENBOOK DUO TOUCH UX482EA i7 1165G7</b></span>
+            </p>
+            <p class="small">
+              <span>
+                ASUS Zenbook Duo 14 UX482EA<br />
+                Intel Evo Platform<br />
+                Intel Core i7-1165G7,<br />
+                14"FHD NanoEdge Touch Display,<br />
+                VGA Intel Iris Xe Graphics<br />
+                8GB/16GB RAM DDR4,<br />
+                512GB/1TB PCIe SSD,<br />
+                Innovative ScreenPad Plus,<br />
+                Windows 10 upgrade able WINDOWS 11
+              </span>
+            </p>
+            <p class="small">
+              <span><b>KELENGKAPAN</b></span
+              ><br />
+              <span>
+                UNIT <br />
+                CHARGER <br />
+                DUS <br />
+                TAS LAPTOP <br />
+              </span>
+            </p>
+            <p>
+              <span class="text-warning"> NEW 100% Original </span><br />
+              Garansi Distributor @1Thn
+            </p>
+          </div>
+        </div>
+        <div class="col border border-2 border-success rounded p-2 shadow">
+          <div class="container-fluid text-start">
+            <span>Atur jumlah dan catatan</span>
+            <h5 id="ukuran"><b>SSD 1 TB,8 GB</b></h5>
+            <div class="input-group fluid">
+              <button class="btn btn-success" id="kurang">-</button>
+              <input type="text" class="text-center" id="jumlah" value="0" min="0" />
+              <button class="btn btn-success" id="tambah">+</button>
+            </div>
+            <p class="mt-3">
+              Stok:<span class="text-warning">sisa 6</span><br />
+              Subtotal:Rp<span class="text-success" id="total">0</span>
+            </p>
+            <hr />
+            <div class="row">
+              <div class="col">
+                <button class="btn btn-outline-success">Beli Langsung</button>
+                <button class="btn btn-outline-success">+ keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="text-center">
+      <div class="marque" id="marquee">selamat berbelanja</div>
+    </footer>
+
+    <script src="../Assets/js/jquery.js"></script>
+    <script src="../Assets/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // perubahan harga
+      $(document).ready(function(){
+      $("#TB").click(function () {
+        $("#harga").text("Rp 24.000.000");
+      });
+      });
+
+      $(document).ready(function(){
+        $("#GB").click(function(){
+            $("#harga").text("Rp 19.000.000")
+        });
+      });
+      $(document).ready(function(){
+        $("#GB").click(function(){
+            $("#ukuran").text("SSD 512 GB")
+        });
+      });
+      $(document).ready(function(){
+        $("#TB").click(function(){
+            $("#ukuran").text("SSD 1 TB")
+        });
+      });
+
+    // gambar
+    $(document).ready(function(){
+        $('#thumb1').click(function(){
+            let newSrc = $(this).attr('src');
+            $('#main-img').attr('src', newSrc);
+        });
+    });
+    $(document).ready(function(){
+        $('#thumb2').click(function(){
+            let newSrc = $(this).attr('src');
+            $('#main-img').attr('src', newSrc);
+        });
+    });
+    $(document).ready(function(){
+        $('#thumb3').click(function(){
+            let newSrc = $(this).attr('src');
+            $('#main-img').attr('src', newSrc);
+        });
+    });
+
+    // pemesanan
+    $(document).ready(function(){
+  let harga = 19000000; // harga per item = 19 juta
+  let stok  = 6;        // stok maksimal
+
+  function updateTotal(){
+    let jumlah = parseInt($("#jumlah").val()) || 0;
+
+    if(jumlah > stok){
+      jumlah = stok;
+      $("#jumlah").val(stok);
+    }
+
+    let total = jumlah * harga;
+    $("#total").text(total.toLocaleString("id-ID"));
+  }
+
+  // tombol tambah
+  $("#tambah").click(function(){
+    let jumlah = parseInt($("#jumlah").val()) || 0;
+    if(jumlah < stok){
+      $("#jumlah").val(jumlah + 1);
+      updateTotal();
+    }
+  });
+
+  // tombol kurang
+  $("#kurang").click(function(){
+    let jumlah = parseInt($("#jumlah").val()) || 0;
+    if(jumlah > 0){
+      $("#jumlah").val(jumlah - 1);
+      updateTotal();
+    }
+  });
+
+  $("#jumlah").on("input", function(){
+    if($(this).val() < 0) $(this).val(0);
+    updateTotal();
+  });
+});
+
+// marquee
+$(document).ready(function(){
+  function runMarquee(){
+    let $marquee = $('#marquee');
+    let width = $marquee.width();
+    let screenWidth = $(window).width();
+
+    // mulai dari kanan
+    $marquee.css({left: screenWidth});
+
+    // animasi berjalan ke kiri
+    $marquee.animate(
+      {left: -width }, 
+      15000,
+      "linear",
+      runMarquee
+    );
+  }
+
+  runMarquee();
+});
+    </script>
+  </body>
+</html>
